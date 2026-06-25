@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>🔐 Secure Authentication System</h1>
+
+<p>
+    Welcome! Please log in to your account or create a new one to continue.
+</p>
+
+<a class="btn" href="{{ url_for('login') }}">
+    Login
+</a>
+
+<a class="btn" href="{{ url_for('register') }}">
+    Register
+</a>
+
+{% endblock %}
